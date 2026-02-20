@@ -1,0 +1,786 @@
+{
+  "024944e5cee39b08": "Alpine Peak Resort",
+  "0327589a75e6ec54": {
+    "d": {
+      "b": {
+        "available": "Disponible",
+        "unavailable": "No disponible"
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "0532d1bb39529265": {
+    "c": "Dificultad",
+    "i": 1,
+    "t": "label"
+  },
+  "0706372c13931291": "Libro",
+  "07f96afdbb213acf": {
+    "c": "Ningún equipo coincide con tus filtros.",
+    "i": 1,
+    "t": "p"
+  },
+  "084bd09dd3a76370": {
+    "c": "Ningún sendero coincide con tus filtros.",
+    "i": 1,
+    "t": "p"
+  },
+  "0b4bbc8018228942": "Mapa de senderos",
+  "0b9a08d8238eb698": {
+    "c": [
+      {
+        "c": {
+          "i": 3,
+          "k": "_gt_n_3",
+          "v": "n"
+        },
+        "i": 2,
+        "t": "p"
+      },
+      {
+        "c": "Abrir",
+        "i": 4,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "0cb952b5986d1c85": {
+    "c": {
+      "d": {
+        "b": {
+          "advanced": "Avanzado",
+          "beginner": "Principiante",
+          "expert": "Experto",
+          "intermediate": "Intermedio"
+        },
+        "t": "b"
+      },
+      "i": 2,
+      "t": "Branch"
+    },
+    "i": 1,
+    "t": "span"
+  },
+  "0ef9464dc819731b": {
+    "c": "Correo electrónico",
+    "i": 1,
+    "t": "label"
+  },
+  "10ed9567155acdf1": {
+    "c": [
+      {
+        "c": "Longitud",
+        "i": 2,
+        "t": "p"
+      },
+      {
+        "c": [
+          {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          " km"
+        ],
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "19b2a24152c924d1": {
+    "c": [
+      {
+        "c": {
+          "i": 3,
+          "k": "_gt_n_3",
+          "v": "n"
+        },
+        "i": 2,
+        "t": "p"
+      },
+      {
+        "c": "Cerrado",
+        "i": 4,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "1b65475a1e5ed11b": {
+    "d": {
+      "b": {
+        "all": "Todos",
+        "closed": "Cerrado",
+        "open": "Abierto",
+        "wind-hold": "Wind Hold"
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "20e245916b966e6e": {
+    "c": [
+      {
+        "c": "Nieve reciente (24h)",
+        "i": 2,
+        "t": "p"
+      },
+      {
+        "c": [
+          {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          " cm"
+        ],
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "24bea56bf3da84d2": "Panel de condiciones de la estación de esquí que muestra profundidad de la nieve, estado de los remontes, mapas de pistas, alquiler de equipo y clases.",
+  "24dccf0346c63d2a": {
+    "d": {
+      "b": {
+        "accessories": "Accesorios",
+        "all": "Todos",
+        "clothing": "Ropa",
+        "ski": "Esquí",
+        "snowboard": "Snowboard"
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "25eb0f0b52a1ffe1": {
+    "c": "Buscar senderos",
+    "i": 1,
+    "t": "label"
+  },
+  "26b632a49623688e": {
+    "d": {
+      "b": {
+        "advanced": "Avanzado",
+        "beginner": "Principiante",
+        "expert": "Experto",
+        "intermediate": "Intermedio"
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "28fb8f61c7604ccb": {
+    "c": [
+      {
+        "c": "Mapa de Pistas",
+        "i": 2,
+        "t": "h1"
+      },
+      {
+        "c": "Explora todas las pistas por dificultad, condiciones de nieve y estado de preparación",
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "2ce30a4df58eb807": {
+    "d": {
+      "b": {
+        "advanced": "Avanzado",
+        "all": "Todos los niveles",
+        "beginner": "Principiante",
+        "expert": "Experto",
+        "intermediate": "Intermedio"
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "32d8dbaad2864413": {
+    "c": "Descripción general de la montaña",
+    "i": 1,
+    "t": "h2"
+  },
+  "32fe7cd0f5cd23e0": {
+    "c": "Tamaño",
+    "i": 1,
+    "t": "p"
+  },
+  "34c215eb49121c14": {
+    "c": "Nombre completo",
+    "i": 1,
+    "t": "label"
+  },
+  "3599723cd6f05829": "Esta es una aplicación de ejemplo creada con General Translation para demostrar la internacionalización. No es un resort de esquí real.",
+  "35dd41a265140e0f": {
+    "c": "No hay lecciones disponibles para este nivel.",
+    "i": 1,
+    "t": "p"
+  },
+  "414c07b5e39a3fbe": {
+    "d": {
+      "b": {
+        "no": "No",
+        "yes": "Sí"
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "47acadcfab4621d7": {
+    "c": [
+      {
+        "c": "Ski Lessons",
+        "i": 2,
+        "t": "h1"
+      },
+      {
+        "c": "Clases grupales y privadas para todos los niveles",
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "4a1747ea2079d0b2": {
+    "d": {
+      "b": {
+        "advanced": "Avanzado",
+        "all": "Todos",
+        "beginner": "Principiante",
+        "expert": "Experto",
+        "intermediate": "Intermedio"
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "4d3cd169a60194a3": {
+    "c": [
+      {
+        "c": "Nieve reciente (48h)",
+        "i": 2,
+        "t": "p"
+      },
+      {
+        "c": [
+          {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          " cm"
+        ],
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "53dbef993e47137c": {
+    "c": "Disponible solo",
+    "i": 1,
+    "t": "span"
+  },
+  "54367c84d57aab9e": {
+    "c": [
+      {
+        "c": "Condiciones de la Montaña",
+        "i": 2,
+        "t": "h1"
+      },
+      {
+        "c": "Condiciones actuales en Alpine Peak Resort",
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "5ffa61aef4c64468": {
+    "c": [
+      {
+        "i": 2,
+        "k": "_gt_n_2",
+        "v": "n"
+      },
+      " horas"
+    ],
+    "i": 1,
+    "t": "span"
+  },
+  "601b060b8589e1f2": "Confirmar reserva",
+  "65784705136aa163": "Estación de esquí | Traducción genérica",
+  "6ab861dfd28a7e28": {
+    "c": "Solo acicalado",
+    "i": 1,
+    "t": "span"
+  },
+  "73a5f313fa430828": "Estado del ascensor",
+  "76b71d73110aa4fd": {
+    "d": {
+      "b": {
+        "closed": "Cerrado",
+        "open": "Abierto",
+        "wind-hold": "Wind Hold"
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "790e4e3f4ab1bc71": "Alquileres",
+  "89e8acc3715e3874": {
+    "c": "Participantes",
+    "i": 1,
+    "t": "label"
+  },
+  "91fc99c9c961902f": {
+    "c": "Categoría",
+    "i": 1,
+    "t": "label"
+  },
+  "92185fbff187fc6d": {
+    "c": [
+      {
+        "c": "Estado de los Remontes",
+        "i": 2,
+        "t": "h1"
+      },
+      {
+        "c": "Estado en tiempo real de todos los remontes de la montaña",
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "9d06aa2b796c85db": {
+    "c": [
+      {
+        "c": {
+          "i": 3,
+          "k": "_gt_n_3",
+          "v": "n"
+        },
+        "i": 2,
+        "t": "p"
+      },
+      {
+        "c": "Wind Hold",
+        "i": 4,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "9f113fa90330827a": {
+    "c": "Tiempo de espera",
+    "i": 1,
+    "t": "p"
+  },
+  "a3c68dc352ee5482": {
+    "c": [
+      {
+        "c": "Temperatura",
+        "i": 2,
+        "t": "p"
+      },
+      {
+        "c": [
+          {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          "°C"
+        ],
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "adb262dc3172609e": {
+    "c": [
+      {
+        "c": "Elevación",
+        "i": 2,
+        "t": "p"
+      },
+      {
+        "c": [
+          {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          " m"
+        ],
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "adc8c526cf3424a7": {
+    "c": [
+      {
+        "c": "Velocidad del viento",
+        "i": 2,
+        "t": "p"
+      },
+      {
+        "c": [
+          {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          " km/h"
+        ],
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "add288cd0d42cd47": [
+    {
+      "i": 1,
+      "k": "_gt_n_1",
+      "v": "n"
+    },
+    " min"
+  ],
+  "b8d370ebdbc3545a": {
+    "c": "Buscar equipo",
+    "i": 1,
+    "t": "label"
+  },
+  "bbdb8cbdfa147736": {
+    "c": "por día",
+    "i": 1,
+    "t": "p"
+  },
+  "c6767ad5791f5f74": "Lecciones",
+  "ce9fa718b21a2edd": {
+    "c": [
+      {
+        "c": "Profundidad de nieve",
+        "i": 2,
+        "t": "p"
+      },
+      {
+        "c": [
+          {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          " cm"
+        ],
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "cfeda4004a2bc700": {
+    "d": {
+      "b": {
+        "accessories": "Accesorios",
+        "clothing": "Ropa",
+        "ski": "Esquí",
+        "snowboard": "Snowboard"
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "d15d4ce9981708e9": "Cancelar",
+  "d398b9580f53a580": {
+    "c": [
+      {
+        "c": "Visibilidad",
+        "i": 2,
+        "t": "span"
+      },
+      {
+        "c": {
+          "d": {
+            "b": {
+              "clear": "Despejado",
+              "fog": "Niebla",
+              "overcast": "Nublado",
+              "partly-cloudy": "Parcialmente nublado"
+            },
+            "t": "b"
+          },
+          "i": 4,
+          "t": "Branch"
+        },
+        "i": 3,
+        "t": "span"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "e4ef2cac497bf2e8": {
+    "c": [
+      {
+        "c": "Riesgo de Avalancha",
+        "i": 2,
+        "t": "span"
+      },
+      {
+        "c": {
+          "d": {
+            "b": {
+              "considerable": "Considerable",
+              "high": "Alto",
+              "low": "Bajo",
+              "moderate": "Moderado"
+            },
+            "t": "b"
+          },
+          "i": 4,
+          "t": "Branch"
+        },
+        "i": 3,
+        "t": "span"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "e4f84418fcb69797": {
+    "c": [
+      {
+        "c": "Profundidad de nieve",
+        "i": 2,
+        "t": "h2"
+      },
+      {
+        "c": [
+          {
+            "c": [
+              {
+                "c": "Base",
+                "i": 5,
+                "t": "span"
+              },
+              {
+                "c": [
+                  {
+                    "i": 7,
+                    "k": "_gt_n_7",
+                    "v": "n"
+                  },
+                  " cm"
+                ],
+                "i": 6,
+                "t": "span"
+              }
+            ],
+            "i": 4,
+            "t": "div"
+          },
+          {
+            "c": {
+              "i": 9,
+              "t": "div"
+            },
+            "i": 8,
+            "t": "div"
+          },
+          {
+            "c": [
+              {
+                "c": "Cima",
+                "i": 11,
+                "t": "span"
+              },
+              {
+                "c": [
+                  {
+                    "i": 13,
+                    "k": "_gt_n_13",
+                    "v": "n"
+                  },
+                  " cm"
+                ],
+                "i": 12,
+                "t": "span"
+              }
+            ],
+            "i": 10,
+            "t": "div"
+          },
+          {
+            "c": {
+              "i": 15,
+              "t": "div"
+            },
+            "i": 14,
+            "t": "div"
+          }
+        ],
+        "i": 3,
+        "t": "div"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "e77c922d5c2d910b": "Condiciones",
+  "e9998e10d8366afd": {
+    "c": [
+      {
+        "c": "Remontes Abiertos",
+        "i": 2,
+        "t": "span"
+      },
+      {
+        "c": [
+          {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          " / ",
+          {
+            "i": 5,
+            "k": "_gt_n_5",
+            "v": "n"
+          }
+        ],
+        "i": 3,
+        "t": "span"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "ee35640f93797e9f": {
+    "d": {
+      "b": {
+        "available": {
+          "c": [
+            "Quedan ",
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " lugares"
+          ],
+          "i": 2,
+          "t": "C2"
+        },
+        "full": "Llena"
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "f97c855c1f3ef2db": {
+    "c": [
+      {
+        "c": "Alquiler de equipos",
+        "i": 2,
+        "t": "h1"
+      },
+      {
+        "c": "Explora y reserva equipos de esquí y snowboard, ropa y accesorios",
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "fa1ac3f23e0ef98b": {
+    "c": [
+      {
+        "c": "Senderos Abiertos",
+        "i": 2,
+        "t": "span"
+      },
+      {
+        "c": [
+          {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          " / ",
+          {
+            "i": 5,
+            "k": "_gt_n_5",
+            "v": "n"
+          }
+        ],
+        "i": 3,
+        "t": "span"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "fa1d03a0c6fd1864": {
+    "c": [
+      {
+        "c": "Capacidad",
+        "i": 2,
+        "t": "p"
+      },
+      {
+        "c": {
+          "i": 4,
+          "k": "_gt_n_4",
+          "v": "n"
+        },
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "fdf4a9bbcecd8935": {
+    "c": "Acicalado",
+    "i": 1,
+    "t": "p"
+  }
+}
